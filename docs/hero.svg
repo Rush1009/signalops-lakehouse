@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">SignalOps Lakehouse</title>
+  <desc id="desc">A lakehouse reliability control plane for replay-safe commerce data.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102236"/><stop offset="1" stop-color="#08111c"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#71f1cc"/><stop offset="1" stop-color="#4aafd4"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#284153" stroke-opacity=".28"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/><rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1020" cy="95" r="120" fill="#3fd2b0" opacity=".08"/><circle cx="1020" cy="95" r="76" fill="none" stroke="#61e4c4" stroke-opacity=".45"/>
+  <circle cx="1020" cy="95" r="48" fill="none" stroke="#61e4c4" stroke-opacity=".65"/><path d="M1020 24v142M949 95h142M970 45l100 100M1070 45 970 145" stroke="#61e4c4" stroke-opacity=".5"/>
+  <circle cx="1020" cy="95" r="8" fill="url(#mint)"/>
+  <text x="72" y="88" fill="#6de7c4" font-family="monospace" font-size="14" letter-spacing="4">COMMERCE DATA / RELIABILITY ENGINEERING</text>
+  <text x="68" y="160" fill="#f1f7fc" font-family="Arial,sans-serif" font-weight="700" font-size="52">SignalOps Lakehouse</text>
+  <text x="72" y="206" fill="#b1c5d5" font-family="Arial,sans-serif" font-size="21">Replay-safe pipelines. Visible quality gates. Trusted business data.</text>
+  <g font-family="monospace" font-size="13" text-anchor="middle">
+    <rect x="72" y="260" width="116" height="38" rx="19" fill="#163445" stroke="#3c6a7d"/><text x="130" y="284" fill="#7be9cc">INGEST</text>
+    <path d="M196 279h38" stroke="#56d5b5" stroke-width="2"/><path d="m229 274 7 5-7 5" fill="none" stroke="#56d5b5" stroke-width="2"/>
+    <rect x="246" y="260" width="116" height="38" rx="19" fill="#163445" stroke="#3c6a7d"/><text x="304" y="284" fill="#7be9cc">VALIDATE</text>
+    <path d="M370 279h38" stroke="#56d5b5" stroke-width="2"/><path d="m403 274 7 5-7 5" fill="none" stroke="#56d5b5" stroke-width="2"/>
+    <rect x="420" y="260" width="116" height="38" rx="19" fill="#163445" stroke="#3c6a7d"/><text x="478" y="284" fill="#7be9cc">REPLAY</text>
+    <path d="M544 279h38" stroke="#56d5b5" stroke-width="2"/><path d="m577 274 7 5-7 5" fill="none" stroke="#56d5b5" stroke-width="2"/>
+    <rect x="594" y="260" width="116" height="38" rx="19" fill="#163445" stroke="#3c6a7d"/><text x="652" y="284" fill="#7be9cc">OBSERVE</text>
+  </g>
+</svg>
