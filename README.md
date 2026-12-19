@@ -6,7 +6,6 @@
   <a href="https://github.com/Rush1009/signalops-lakehouse/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Rush1009/signalops-lakehouse/ci.yml?branch=main&label=CI&style=for-the-badge"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img alt="Azure architecture" src="https://img.shields.io/badge/Azure-ready-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
-  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-50d6be?style=for-the-badge">
 </p>
 
 <h1 align="center">SignalOps Lakehouse</h1>
@@ -144,6 +143,3 @@ docker-compose.yml           One-command demo
 
 All displayed commerce data is synthetic. No credentials or cloud access are needed for the local demo.
 
-## License
-
-MIT; see [`LICENSE`](LICENSE).
