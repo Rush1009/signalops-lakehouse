@@ -1,0 +1,11 @@
+services:
+  signalops:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - signalops-data:/app/data
+    environment:
+      SIGNALOPS_DATA_DIR: /app/data
+volumes:
+  signalops-data:
