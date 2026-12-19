@@ -1,0 +1,1 @@
+"""SignalOps Lakehouse demo package."""
